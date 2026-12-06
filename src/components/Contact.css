@@ -1,0 +1,19 @@
+.contact { position: relative; overflow: hidden; isolation: isolate; background: #171511; }
+.contact-bg { position: absolute; z-index: -1; inset: 0; opacity: .18; background: url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85") center 55% / cover; filter: grayscale(1); }
+.contact-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #171511 0%, rgba(23,21,17,.8) 55%, #171511 100%); }
+.contact-inner { text-align: center; }
+.contact h2 { margin-top: 22px; font: 800 clamp(65px, 10vw, 130px)/.78 var(--heading); letter-spacing: -2px; text-transform: uppercase; }
+.contact h2 span { color: var(--gold); }
+.contact-description { margin-top: 28px; color: var(--muted); font-size: 13px; }
+.contact-button { display: inline-flex; align-items: center; gap: 13px; margin-top: 32px; padding: 19px 25px; background: var(--gold); color: #17130e; font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.contact-details { display: flex; justify-content: center; gap: 85px; margin-top: 100px; padding-top: 35px; border-top: 1px solid var(--line); text-align: left; }
+.contact-details > div { display: flex; align-items: flex-start; gap: 15px; }
+.contact-details svg { color: var(--gold); }
+.contact-details h3 { font-size: 10px; letter-spacing: 1px; }
+.contact-details p { margin-top: 7px; color: var(--muted); font-size: 11px; }
+.demo-warning { margin-top: 45px; color: #777168; font-size: 10px; }
+@media (max-width: 650px) {
+  .contact-details { flex-direction: column; align-items: center; gap: 25px; margin-top: 65px; }
+  .contact-details > div { width: 250px; }
+  .contact h2 { font-size: clamp(65px, 17vw, 100px); }
+}

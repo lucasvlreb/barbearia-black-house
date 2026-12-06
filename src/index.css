@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #eee9df;
+  background: #11110f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --bg: #11110f;
+  --surface: #1b1a17;
+  --surface-light: #24221e;
+  --gold: #c49a62;
+  --gold-light: #dfb77f;
+  --text: #eee9df;
+  --muted: #a49d92;
+  --line: rgba(238, 233, 223, .13);
+  --heading: "Barlow Condensed", sans-serif;
+  --body: "DM Sans", sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { min-width: 320px; background: var(--bg); color: var(--text); overflow-x: hidden; }
+body, button, a { font-family: var(--body); }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; }
+img { display: block; max-width: 100%; }
+::selection { background: var(--gold); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+.container { width: min(1200px, 88%); margin-inline: auto; }
+.section-padding { padding-block: 125px; }
+.eyebrow { color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; }
+.section-heading { max-width: 700px; margin-bottom: 58px; }
+.section-title { margin-top: 17px; font-family: var(--heading); font-size: clamp(48px, 7vw, 88px); font-weight: 600; line-height: .9; letter-spacing: -.5px; text-transform: uppercase; }
+.section-description { margin-top: 20px; max-width: 480px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.gold-text { color: var(--gold); }
+@media (max-width: 768px) {
+  .section-padding { padding-block: 85px; }
+  .container { width: 90%; }
+  .section-heading { margin-bottom: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
